@@ -1,8 +1,8 @@
 **Getting Started**
 
-* [[The warriorjs command]]
-* [[Command Line Options for warriorjs]]
-* [[Setup your profile]]
+* [[Installation]]
+* [[Command Line options for warriorjs]]
+* [[Profile setup]]
 
 **The game**
 
