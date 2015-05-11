@@ -1,1 +1,1 @@
-When you first start, your warrior will only have a few abilities, but with each level your abilities will grow. A warrior has two kinds of abilities: [actions](Actions) and senses.
+When you first start, your warrior will only have a few abilities, but with each level your abilities will grow. A warrior has two kinds of abilities: [actions](Actions) and [senses](Senses).
