@@ -7,6 +7,7 @@
 **The game**
 
 * [[Objective]]
+* [[Playing]]
 * [[Scoring]]
 * [[Perspective]]
 
