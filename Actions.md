@@ -39,3 +39,4 @@ An action is something that effects the game in some way. **Only one action can 
   
   > Kills you and all surrounding units. You probably don't want to do this intentionally.
 
+NOTE: The possible directions for actions and senses are 'forward', 'left', 'right' and 'backward'.
