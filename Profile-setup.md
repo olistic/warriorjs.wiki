@@ -12,4 +12,4 @@ class Player {
 global.Player = Player;
 ```
 
-Next to the Player.js file is the README file, which will change as you progress in the game describing the level you are playing.
+Next to the Player.js file is the README file, which will change as you progress in the game describing the level you are currently in.
