@@ -12,6 +12,4 @@ class Player {
     }
   }
 }
-
-global.Player = Player;
 ```
