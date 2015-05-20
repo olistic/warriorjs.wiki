@@ -20,6 +20,10 @@ You can call methods on a space to gather information about what is there. Here 
   
   > Returns `true` if this is the edge of the level. You can't walk here.
 
+* `space.isTicking()`:
+
+  > Returns `true` if this space contains a bomb which will explode in time.
+
 You will often call these methods directly after a sense. For example, the `feel` sense returns one `Space`. You can call `isCaptive()` on this to determine if a captive is in front of you.
 
 ```javascript
